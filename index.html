@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folio — Private PDF Tools</title>
+<meta name="description" content="Folio — every PDF operation runs 100% on your device. Nothing ever leaves. No accounts, no tracking, no network.">
+<style>
+  :root{
+    --paper:#F4EFE6;
+    --ink:#28231E;
+    --charcoal:#3A351C;
+    --rule:#2A2621;
+    --red:#C02423;
+  }
+  *{box-sizing:border-box;}
+  html{ -webkit-text-size-adjust:100%; }
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:Georgia,'Times New Roman',serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{ max-width:720px; margin:0 auto; padding:48px 24px 72px; }
+  .masthead{ text-align:center; border-top:3px double var(--rule); border-bottom:3px double var(--rule); padding:20px 0; margin-bottom:36px; }
+  .masthead h1{ font-size:clamp(40px,9vw,64px); margin:0; letter-spacing:-1px; font-weight:700; }
+  .masthead .sub{ display:block; margin-top:8px; font-family:Georgia,serif; font-size:12px; letter-spacing:2.2px; text-transform:uppercase; color:var(--charcoal); }
+  .badge{ display:inline-block; margin-top:14px; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--red); }
+  .badge::before{ content:"\25CF"; margin-right:6px; }
+  .lede{ font-size:clamp(20px,4vw,26px); line-height:1.45; margin:0 0 28px; }
+  .lede strong{ color:var(--red); }
+  p{ font-size:18px; }
+  .kicker{ text-align:center; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--charcoal); margin:40px 0 8px; }
+  .kicker::before,.kicker::after{ content:"\2014"; color:var(--rule); margin:0 10px; }
+  ul.features{ list-style:none; padding:0; margin:0 0 8px; columns:2; column-gap:32px; }
+  ul.features li{ padding:6px 0; font-size:17px; border-bottom:1px solid #d9d0c0; -webkit-column-break-inside:avoid; break-inside:avoid; }
+  nav.links{ text-align:center; margin:44px 0 0; border-top:1px solid var(--rule); padding-top:28px; }
+  nav.links a{ color:var(--ink); font-size:18px; text-decoration:none; border-bottom:2px solid var(--red); padding-bottom:2px; margin:0 16px; }
+  nav.links a:hover{ color:var(--red); }
+  footer{ text-align:center; margin-top:48px; font-size:13px; color:var(--charcoal); letter-spacing:1px; }
+  @media (max-width:540px){ ul.features{ columns:1; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <h1>Folio</h1>
+    <span class="sub">Private Edition &middot; Est. 2026</span>
+    <span class="badge">Offline &middot; No Network</span>
+  </header>
+
+  <main>
+    <p class="lede"><strong>Private PDF Tools.</strong> Every PDF operation, 100% on your device. Nothing ever leaves.</p>
+
+    <p>Folio merges, splits, converts, compresses, OCRs, secures and signs your documents entirely on your device. There are no accounts, no analytics, no third-party SDKs, and the app makes no network connections at all. Your files are processed locally and never leave the device.</p>
+
+    <p class="kicker">What Folio Does</p>
+    <ul class="features">
+      <li>Merge &amp; combine</li>
+      <li>Split &amp; extract pages</li>
+      <li>Reorder, rotate, delete</li>
+      <li>Compress</li>
+      <li>PDF &harr; image</li>
+      <li>OCR scanned documents</li>
+      <li>Convert to/from Office</li>
+      <li>Password protect</li>
+      <li>Watermark &amp; page numbers</li>
+      <li>Redact &amp; flatten</li>
+      <li>Fill forms &amp; sign</li>
+      <li>All 100% on device</li>
+    </ul>
+
+    <nav class="links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </main>
+
+  <footer>
+    Published by Quantyx &middot; Vuyo Nkadimeng
+  </footer>
+</div>
+</body>
+</html>
